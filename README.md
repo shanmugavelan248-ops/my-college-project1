@@ -1,0 +1,1 @@
+# Interview Question Generator\n\nA simple static interview practice website. Open index.html in a browser, or deploy the repository as a static site. Select a role and difficulty, generate questions, enter answers, and view basic length-based feedback. No backend or API required.\n
